@@ -1,0 +1,18 @@
+{
+  "elasticnet": {
+    "alpha": 0.001116,
+    "l1_ratio": 0.9673
+  },
+  "xgboost": {
+    "max_depth": 6,
+    "learning_rate": 0.01,
+    "subsample": 0.8,
+    "colsample_bytree": 0.4,
+    "colsample_bylevel": 0.8,
+    "min_child_weight": 1,
+    "gamma": 0.0,
+    "reg_alpha": 0.008906664824026949,
+    "reg_lambda": 0.6121276495476358,
+    "n_estimators": 1735
+  }
+}
