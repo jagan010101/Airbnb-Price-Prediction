@@ -1,18 +1,18 @@
 {
   "elasticnet": {
-    "alpha": 0.001116,
-    "l1_ratio": 0.9673
+    "alpha": 0.0010727168643457554,
+    "l1_ratio": 0.9960256040931793
   },
   "xgboost": {
-    "max_depth": 6,
+    "max_depth": 5,
     "learning_rate": 0.01,
-    "subsample": 0.8,
-    "colsample_bytree": 0.4,
-    "colsample_bylevel": 0.8,
+    "subsample": 0.7,
+    "colsample_bytree": 0.5,
+    "colsample_bylevel": 0.7,
     "min_child_weight": 1,
     "gamma": 0.0,
-    "reg_alpha": 0.008906664824026949,
-    "reg_lambda": 0.6121276495476358,
-    "n_estimators": 1735
+    "reg_alpha": 0.040671839811108106,
+    "reg_lambda": 0.05210846533338753,
+    "n_estimators": 1560
   }
 }
